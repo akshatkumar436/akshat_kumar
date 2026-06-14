@@ -1,0 +1,28 @@
+1. The submission contains a source archive named arcadium_site.zip.
+2. index.html is present in the archive root folder.
+3. browse.html is present in the archive root folder.
+4. play.html is present in the archive root folder.
+5. about.html is present in the archive root folder.
+6. A live website URL can be found in README.md.
+7. Header height measures 64px at a viewport width of 1280px.
+8. The header logo text reads Arcadium.
+9. Hex color #7C3AED is used for the header logo text.
+10. The page background is colored #0F172A.
+11. Game card backgrounds use #1E293B.
+12. Heading text uses the Poppins font family.
+13. Body text uses the Inter font family.
+14. Hero banner height measures 320px at 1280px viewport width.
+15. Exactly 6 category chips are visible on the home page.
+16. Exactly 24 game cards are visible in the home page grid.
+17. A 4 column grid layout is shown on the home page at 1280px width.
+18. A 2 column grid layout is shown on the home page at 375px width.
+19. Every game thumbnail keeps a 16:9 aspect ratio.
+20. The play page game stage has a width of 800px at 1280px viewport width.
+21. 2048 reaches a game over state during normal play.
+22. Snake reaches a game over state during normal play.
+23. Memory Match reaches a win state during normal play.
+24. Exactly 4 related game cards are displayed below the game description.
+25. The home page remains free of horizontal scrolling at 360px viewport width.
+26. Every home page image includes an alt attribute.
+27. Body text maintains a contrast ratio of at least 4.5:1 against the page background.
+28. The footer copyright text is © 2026 Arcadium.

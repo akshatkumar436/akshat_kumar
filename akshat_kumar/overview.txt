@@ -1,0 +1,24 @@
+I am launching a small browser gaming brand called Arcadium. I want a website
+where people open a page and play casual games right in the browser, with no
+download and no install. I want people to see a grid of game thumbnails, pick
+one, and start playing right away. I want that same feel for Arcadium.
+
+I need the front end only. There is no login, no payment, and no server work in
+this job. The site has 4 pages: a home page with a featured game and a grid of
+24 game cards, a browse page where I can filter games by 6 categories, a game
+page where the game plays inside a stage, and a short about page.
+
+The look is dark with a violet and cyan accent. The logo text says Arcadium in
+violet. Heading text uses Poppins and body text uses Inter. The home grid shows
+4 cards per row on a wide screen, 3 cards per row on a tablet, and 2 cards per
+row on a phone. Each card has a 16 by 9 thumbnail, a title, and a category
+label.
+
+For the games, I want 3 of them actually working: 2048, Snake, and Memory
+Match. The other 21 cards can open the game page with a short message that says
+the game is not available yet. I will use placeholder thumbnails that I provide.
+
+At the end I want a zip of the code, a README inside it, and a live link on a
+free host like GitHub Pages or Netlify so I can open the site and show it to
+people. I have 1 revision round in this job for fixing layout, colors, fonts,
+or game wiring.

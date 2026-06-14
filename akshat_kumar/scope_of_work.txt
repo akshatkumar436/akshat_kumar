@@ -1,0 +1,58 @@
+I am one person launching a browser gaming brand called Arcadium. I want the
+front end of a website where visitors play casual HTML5 games in the browser.
+Below is what I want and what I do not need.
+
+What I want:
+
+1. A static front end built with HTML5, CSS3, and JavaScript at the ES6 level,
+   with no back end and no database.
+2. Four pages at the archive root: index.html for the home page, browse.html
+   for the browse page, play.html for the game page, about.html for the about
+   page.
+3. A dark palette built from 6 hex values only: base #0F172A, surface #1E293B,
+   primary accent #7C3AED, secondary accent #22D3EE, primary text #F1F5F9,
+   muted text #94A3B8.
+4. Poppins at weight 600 for headings, Inter at weight 400 for body text, with
+   a 16px body size.
+5. A header on all 4 pages that is 64px tall on desktop, shows the text logo
+   Arcadium in #7C3AED at 24px on the left, a 360px search box in the center
+   with the placeholder Search games, and 3 links on the right: Home, Browse,
+   About.
+6. A home page with a 320px hero banner that has a featured game title, one
+   description line, and a Play now button that is 44px tall.
+7. A row of 6 category chips: Action, Puzzle, Arcade, Racing, Sports, Board.
+8. A home game grid of 24 cards that shows 4 cards per row on a 1280px screen,
+   3 cards per row on an 800px screen, 2 cards per row on a 375px screen, with
+   a 16px gap.
+9. Game cards that each have a 16 by 9 thumbnail, a 16px title, a 13px
+   category label in #94A3B8, a #1E293B background, a 12px corner radius, and a
+   4px lift on hover.
+10. A browse page with a 220px filter rail listing the 6 categories on desktop,
+    a dropdown filter on a 375px phone, client side filtering with no reload,
+    and a sort control with 2 values: A to Z, Newest.
+11. A game page with an 800px wide stage that is 600px tall on desktop, a game
+    title at 28px, a description, a Fullscreen button that is 40px tall, and a
+    related row of 4 cards.
+12. Three working games wired into the game page: 2048 to a game over state,
+    Snake to a game over state, Memory Match to a win state.
+13. The other 21 cards open the game page with the message This game is not
+    available yet.
+14. No horizontal scrollbar at a 360px width, tap targets of at least 44px on a
+    phone, an alt attribute on every image, body text contrast of at least
+    4.5 to 1.
+15. A zip named arcadium_site.zip with all code and assets, a README inside it
+    with run steps and the live link, and 1 live URL on a free host.
+16. One revision round for fixes to layout, palette, fonts, game wiring.
+
+Not needed:
+
+1. No visitor account, login, or sign up.
+2. No back end, database, or server side code.
+3. No payment, in app purchase, or checkout.
+4. No game build past the 3 named games.
+5. No native mobile app for any store.
+6. No multiplayer, network play, or leaderboard server.
+7. No content management system or admin panel.
+8. No ad script or tracking script.
+9. No page past the 4 named pages.
+10. No custom artwork. I provide the placeholder thumbnails.
